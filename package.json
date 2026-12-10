@@ -1,0 +1,40 @@
+{
+  "name": "parcel-planet",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PARCEL PLANET — 3D Idle Logistics Tycoon on a Geographically Accurate Low-Poly Diorama Earth",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "geo:build": "python tools/geodata/build_geodata.py",
+    "blender:build": "\"C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe\" --background --python tools/blender/generate_all_assets.py"
+  },
+  "dependencies": {
+    "earcut": "^3.0.1",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.171.0",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/earcut": "^2.1.4",
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/three": "^0.171.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}
