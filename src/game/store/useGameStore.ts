@@ -178,11 +178,12 @@ export const useGameStore = create<GameStore>((set, get) => ({
 
   initWorld: async () => {
     if (get().loaded) return;
+    const base = import.meta.env.BASE_URL;
     const [cRes, cityRes, mtnRes, rivRes] = await Promise.all([
-      fetch('/assets/geo/countries.json'),
-      fetch('/assets/geo/cities.json'),
-      fetch('/assets/geo/mountains.json'),
-      fetch('/assets/geo/rivers.json'),
+      fetch(`${base}assets/geo/countries.json`),
+      fetch(`${base}assets/geo/cities.json`),
+      fetch(`${base}assets/geo/mountains.json`),
+      fetch(`${base}assets/geo/rivers.json`),
     ]);
     const countries: CountryData[] = await cRes.json();
     const rawCities: CityData[] = await cityRes.json();
