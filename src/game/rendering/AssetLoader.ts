@@ -58,7 +58,7 @@ export function loadModelTemplate(key: ModelKey): Promise<THREE.Group> {
 
   const promise = new Promise<THREE.Group>((resolve, reject) => {
     loader.load(
-      `/assets/models/${key}.glb`,
+      `${import.meta.env.BASE_URL}assets/models/${key}.glb`,
       (gltf) => {
         const group = gltf.scene;
         group.traverse((obj) => {
